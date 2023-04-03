@@ -1,1 +1,0 @@
-https://www.figma.com/file/PHRSPjEUxbSCHLdwIvYcBc/StoryJournal-2?node-id=0%3A1&t=Z2TXvOCTmtssliuV-1
